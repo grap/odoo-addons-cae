@@ -15,6 +15,8 @@ class AccountPayment(models.Model):
 
     _fiscal_company_forbid_fiscal_type = ["group"]
 
+    partner_id = fields.Many2one(check_company=False)
+
     destination_account_id = fields.Many2one(check_company=False)
 
     outstanding_account_id = fields.Many2one(check_company=False)
