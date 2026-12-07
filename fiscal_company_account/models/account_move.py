@@ -15,9 +15,13 @@ class AccountMove(models.Model):
 
     _fiscal_company_forbid_fiscal_type = ["group", "fiscal_mother"]
 
+    partner_id = fields.Many2one(check_company=False)
+
     journal_id = fields.Many2one(check_company=False)
 
     fiscal_position_id = fields.Many2one(check_company=False)
+
+    partner_bank_id = fields.Many2one(check_company=False)
 
     @api.onchange("partner_id")
     def _onchange_partner_id(self):
