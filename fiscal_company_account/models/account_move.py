@@ -21,6 +21,8 @@ class AccountMove(models.Model):
 
     fiscal_position_id = fields.Many2one(check_company=False)
 
+    partner_bank_id = fields.Many2one(check_company=False)
+
     @api.onchange("partner_id")
     def _onchange_partner_id(self):
         return super(

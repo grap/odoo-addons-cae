@@ -20,3 +20,5 @@ class AccountPayment(models.Model):
     destination_account_id = fields.Many2one(check_company=False)
 
     outstanding_account_id = fields.Many2one(check_company=False)
+
+    partner_bank_id = fields.Many2one(check_company=False)
