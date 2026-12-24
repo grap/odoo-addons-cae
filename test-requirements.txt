@@ -1,2 +1,3 @@
 odoo-test-helper
 git+https://github.com/grap/grap-odoo-business@16.0#subdirectory=setup/recurring_consignment
+git+https://github.com/grap/web@16.0-IMP-web_responsive_company-add-colors-SLG#subdirectory=setup/web_responsive_company
